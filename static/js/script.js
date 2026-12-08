@@ -9,7 +9,7 @@
     ['#rok-recognition', 'Dosežki'],
     ['#rok-beyond', 'Besede in oder'],
     ['.entry:nth-child(1) h3', 'Državni prvak v umetni inteligenci', 0],
-    ['.entry:nth-child(1) p', 'Državno prvenstvo v umetni inteligenci v Sloveniji.', 0],
+    ['.entry:nth-child(1) p', 'Državno prvenstvo v umetni inteligenci v Sloveniji. Leta 2027 bom Slovenijo zastopal na IOIA v Vietnamu.', 0],
     ['.pending', 'Povezavo do uradnih rezultatov dodam, ko bodo objavljeni.'],
     ['.entry:nth-child(2) h3', 'Prvo mesto v tekmovalnem programiranju', 0],
     ['.entry:nth-child(2) p', 'ACM RTK · Mladi RTK, druga skupina<br>Zlato priznanje · 400 / 400 točk', 0],
