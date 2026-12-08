@@ -1,112 +1,45 @@
-body {
-    overflow-x: hidden;
-    padding: 0;
-    margin: 0;
-
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-
-    color: white;
-    background-color: rgb(28, 28, 28);
-}
-
-p {
-    margin-top: 10px;
-    margin-bottom: 10px;
-}
-
-.first-page-welcome-container {
-    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(/static/black-marble-bg.jpeg);
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-
-    width: 100%;
-    height: 100vh;
-
-    position: fixed;
-    top: 0;
-    left: 0;
-}
-
-.first-page-content-container {
-    position: absolute;
-    width: max-content;
-
-    top: 50%;
-    left: 50%;
-
-    transform: translate(-50%, -50%);
-}
-
-#name {
-    text-align: center;
-    color: white;
-    font-size: clamp(2.5rem, 7vw, 6rem);
-    font-weight: bold;
-    pointer-events: none;
-}
-
-a {
-    color: rgba(255, 255, 255, 0.7);
-    text-decoration: underline solid;
-}
-
-#mail {
-    font-size: clamp(1rem, 2vw, 1.5rem);
-
-    display: flex;
-    width: max-content;
-    margin-left: auto;
-    margin-right: auto;
-
-    text-decoration: none !important;
-}
-
-.overlay {
-    position: absolute;
-    top: 100vh;
-    background-color: rgb(28, 28, 28);
-    width: 100%;
-    min-height: 100vh;
-    box-sizing: border-box;
-
-    display: flex;
-    flex-direction: column;
-}
-
-.content {
-    max-width: max-content;
-    margin: auto auto;
-
-    padding: 10px 25px;
-    box-sizing: border-box;
-}
-
-.content ul li:not(:first-child) {
-    margin-top: 5px;
-}
-
-.foot {
-    margin-top: auto;
-    width: 100%;
-    box-sizing: border-box;
-    background-color: rgb(15, 15, 15);
-    padding: 5px 10px;
-}
-
-.foot ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    justify-content: center;
-    max-width: max-content;
-    margin-right: auto;
-    margin-left: auto;
-    padding: 0;
-}
-
-.foot ul li {
-    text-decoration: none;
-    list-style-type: none;
-}
+#rok-portfolio { --paper:light-dark(#faf9f6,#191a18); --ink:light-dark(#262c28,#e7e9e3); --quiet:light-dark(#666c65,#a9afa5); --line:light-dark(#dedfd7,#383d35); --accent:light-dark(#38684b,#a1c9a9); background:var(--paper); color:var(--ink); font-family:Arial,Helvetica,sans-serif; padding:36px 48px 28px; box-sizing:border-box; }
+    #rok-portfolio * {box-sizing:border-box}
+    #rok-portfolio header {display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:12px;letter-spacing:.04em}
+    #rok-portfolio .mark {font-weight:600;letter-spacing:-.04em;font-size:20px}
+    #rok-portfolio .location {color:var(--quiet)}
+    #rok-portfolio main {max-width:760px;margin:0 auto}
+    #rok-portfolio .intro {padding:70px 0 42px}
+    #rok-portfolio .eyebrow {color:var(--accent);font-size:11px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 16px}
+    #rok-portfolio h1 {font-family:Georgia,'Times New Roman',serif;font-size:clamp(48px,8vw,78px);font-weight:400;line-height:1.04;letter-spacing:-.055em;margin:0 0 22px}
+    #rok-portfolio .intro p {max-width:490px;font-size:17px;line-height:1.65;color:var(--quiet);margin:0}
+    #rok-portfolio .intro p strong {color:var(--ink);font-weight:400}
+    #rok-portfolio .section {border-top:1px solid var(--line);padding:26px 0;display:grid;grid-template-columns:125px 1fr;gap:20px}
+    #rok-portfolio h2 {margin:3px 0 0;font-size:11px;font-weight:400;letter-spacing:.10em;text-transform:uppercase;color:var(--quiet)}
+    #rok-portfolio .entries {display:grid;gap:24px}
+    #rok-portfolio .entry-top {display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+    #rok-portfolio h3 {font-size:15px;line-height:1.5;font-weight:500;margin:0;letter-spacing:-.015em}
+    #rok-portfolio time {font-size:11px;color:var(--quiet);white-space:nowrap}
+    #rok-portfolio .entry p {margin:5px 0 0;font-size:13px;line-height:1.65;color:var(--quiet)}
+    #rok-portfolio a {color:var(--accent);text-decoration:none;text-underline-offset:4px}
+    #rok-portfolio a:hover {text-decoration:underline}
+    #rok-portfolio a:focus-visible {outline:2px solid var(--accent);outline-offset:5px}
+    #rok-portfolio .source {display:inline-block;margin-top:8px;font-size:12px}
+    #rok-portfolio .pending {font-size:11px;color:var(--quiet);margin-top:5px}
+    #rok-portfolio footer {border-top:1px solid var(--line);margin-top:8px;padding-top:24px;display:flex;justify-content:space-between;gap:20px;align-items:center;font-size:12px;flex-wrap:wrap}
+    #rok-portfolio .links {display:flex;gap:22px;flex-wrap:wrap}
+    #rok-portfolio .footer-note {color:var(--quiet);font-family:Georgia,serif;font-style:italic}
+    @media(max-width:550px) {#rok-portfolio {padding:26px 23px} #rok-portfolio header {padding-right:60px} #rok-portfolio .intro {padding:48px 0 32px} #rok-portfolio .intro p {font-size:15px} #rok-portfolio .section {grid-template-columns:1fr;gap:18px} #rok-portfolio .entry-top {align-items:start} #rok-portfolio .location {font-size:10px} }
+  
+html { color-scheme: light dark; }
+body { margin:0; background:light-dark(#faf9f6,#191a18); }
+#rok-portfolio { min-height:100svh; }
+#rok-portfolio .header-right { display:flex;align-items:center;gap:26px;flex-wrap:wrap;justify-content:flex-end; }
+#rok-portfolio .language-switch { display:flex;align-items:center;gap:4px;color:var(--line);font-size:12px; }
+#rok-portfolio .language-switch button { font:inherit;letter-spacing:.04em;border:0;background:transparent;color:var(--quiet);padding:10px 7px;min-height:44px;min-width:36px;cursor:pointer;text-underline-offset:6px; }
+#rok-portfolio .language-switch button[aria-pressed="true"] { color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px; }
+#rok-portfolio button:focus-visible { outline:2px solid var(--accent);outline-offset:3px; }
+#rok-portfolio .entry-top h3 { min-width:0; }
+#rok-portfolio h3 { font-size:16px; }
+#rok-portfolio .entry p { font-size:16px; }
+#rok-portfolio .source, #rok-portfolio footer { font-size:14px; }
+#rok-portfolio .pending, #rok-portfolio time { font-size:12px; }
+.skip-link { position:absolute;left:16px;top:-100px;padding:12px;background:light-dark(#faf9f6,#191a18);color:light-dark(#262c28,#e7e9e3);z-index:2; }
+.skip-link:focus { top:12px; }
+@media(min-width:1000px) { #rok-portfolio {padding-left:max(48px,calc((100vw - 960px)/2));padding-right:max(48px,calc((100vw - 960px)/2));} }
+@media(max-width:550px) { #rok-portfolio .header-right {gap:8px} #rok-portfolio .location {display:none} #rok-portfolio .entry-top {flex-wrap:wrap;gap:4px 12px} }
